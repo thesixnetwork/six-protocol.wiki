@@ -47,7 +47,7 @@ Enjoy your solidity journey!!!!!!! 😄 😄
 
 # Recover old seed phase
 You also able to use old seed phase and make it recover you original address (but it is cannot use with evm or metamask) by
-``bash
+```bash
 sixd keys add <name(cosmos)> --algo secp256k1 --coin-type 118 --recover --keyring-backend os
 ```
 
