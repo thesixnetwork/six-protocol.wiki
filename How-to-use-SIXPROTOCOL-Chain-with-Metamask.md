@@ -43,3 +43,12 @@ sixd keys export <name> --keyring-backend os --unsafe --unarmored-hex
 it will return you private key then you can import to Metamask!!!
 
 Enjoy your solidity journey!!!!!!! 😄 😄 
+
+
+# Recover old seed phase
+You also able to use old seed phase and make it recover you original address (but it is cannot use with evm or metamask) by
+``bash
+sixd keys add <name(cosmos)> --algo secp256k1 --coin-type 118 --recover --keyring-backend os
+```
+
+*REMIND* IT WILL NOT WORK WITH EVM
