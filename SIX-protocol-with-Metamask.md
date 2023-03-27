@@ -33,8 +33,14 @@ I'll will assume that you already had coin or if you had coin from old account y
 Then we are ready to convert coin by using this command
 
 ```bash
-sixd tx tokenmngr convert-to-atto 100000000usix --from <name> --gas auto --gas-prices 1.25usix --gas-adjustment 1.5 -y --keyring-backend os --chain-id fivenet --node https://rpc1.fivenet.sixprotocol.net:443
+sixd tx tokenmngr convert-to-atto 60000000usix --from <name> --gas auto --gas-prices 1.25usix --gas-adjustment 1.5 -y --keyring-backend os --chain-id fivenet --node https://rpc1.fivenet.sixprotocol.net:443
 ```
+
+You will get 60000000000000000000asix and you are able to convert it back anytime you want by
+```bash 
+sixd tx tokenmngr convert-to-atto 60000000000000000000asix --from <name> --gas auto --gas-prices 1.25usix --gas-adjustment 1.5 -y --keyring-backend os --chain-id fivenet --node https://rpc1.fivenet.sixprotocol.net:443
+```
+*Reject for amount that contain non zero after 12th(desc) such as 60000000100000000000asix*
 
 # How to export private for import to Metamask
 ```bash
