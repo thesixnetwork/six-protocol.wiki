@@ -23,7 +23,7 @@ This is important because the account module will not use as old version and new
 ```bash
 sixd keys add <name> --keyring-backend os
 ```
-* PLASE replace <name> with any string do you want and remember the seed phrase.
+**PLASE replace <name> with any string do you want and remember the seed phrase.**
 
 Now we are ready to go
 
