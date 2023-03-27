@@ -37,6 +37,8 @@ sixd tx tokenmngr convert-to-atto 60000000usix --from <name> --gas auto --gas-pr
 ```
 
 You will get 60000000000000000000asix and you are able to convert it back anytime you want by
+
+## You alse able to convert it back to usix anytime you want.
 ```bash 
 sixd tx tokenmngr convert-to-atto 60000000000000000000asix --from <name> --gas auto --gas-prices 1.25usix --gas-adjustment 1.5 -y --keyring-backend os --chain-id fivenet --node https://rpc1.fivenet.sixprotocol.net:443
 ```
