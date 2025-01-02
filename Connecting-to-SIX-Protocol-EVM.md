@@ -4,7 +4,7 @@ To add SIX Protocol EVM to your wallet (ex: Metamask)
 
 ## Mainnet
 
-1. EVM Chainlist visit: [Click Here]()
+1. EVM Chainlist visit: [Click Here](https://chainlist.org/?testnets=false&search=Six+Protocol)
 2. Use the information:
 
 | Properties | Network details |
