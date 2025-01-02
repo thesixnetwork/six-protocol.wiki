@@ -1,5 +1,3 @@
-# Connecting to SIX Protocol Cosmos
-
 To add SIX Protocol Cosmos to your wallet (ex: Keplr)
 
 ## Mainnet
