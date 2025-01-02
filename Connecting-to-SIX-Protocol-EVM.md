@@ -1,5 +1,3 @@
-# Connecting to SIX Protocol EVM
-
 To add SIX Protocol EVM to your wallet (ex: Metamask)
 
 ## Mainnet
