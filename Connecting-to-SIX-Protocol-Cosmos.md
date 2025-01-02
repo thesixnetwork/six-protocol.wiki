@@ -17,7 +17,7 @@ To add SIX Protocol Cosmos to your wallet (ex: Keplr)
 
 ## Testnet
 
-1. EVM Chainlist visit: [Click Here](https://chains.keplr.app/)
+1. Keplr Chain registry visit: [Click Here](https://chains.keplr.app/)
 2. Use the information:
 
 | Properties | Network details |
