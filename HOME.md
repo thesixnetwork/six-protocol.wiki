@@ -15,6 +15,3 @@ SIX Protocol’s EVM support offers a range of benefits. Here are some of the ke
 5. Security and trustworthiness: SIX Protocol’s focus on security and trust ensures that the network is safe and reliable, giving users peace of mind when using the platform.
 
 By leveraging the benefits of SIX Protocol’s EVM support, developers and businesses can unlock a world of new possibilities and tap into the full potential of the blockchain.
-
-
-Tryna test
